@@ -14,6 +14,7 @@ B.A. in Mathematics
 ## Projects
 
 - [**Calve**](https://github.com/aiskakov28/calve) — Jepsen-style correctness testing for Apache Iceberg REST catalogs.
+- [**Terrain Rasterizer**](https://github.com/aldusialn/terrain_rasterizer) — C++20 software rasterizer for USGS terrain meshes with scalar, AVX2, and AVX-512 backends.
 
 ## Research & Publications
 
